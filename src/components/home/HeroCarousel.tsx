@@ -46,8 +46,8 @@ const slides: HeroSlide[] = [
     primaryCtaLink: "/book-consultation",
     secondaryCtaText: "Explore The Tree of Life",
     secondaryCtaLink: "#the-tree-of-life",
-    image: "/images/clinic-sanctuary-clean.jpg",
-    alt: "Nutri Wellness Luxury Clinic Sanctuary",
+    image: "/images/functional-medicine-consult.jpg",
+    alt: "Doctor reviewing health results with a patient during a functional medicine consultation",
   },
   {
     id: 2,
