@@ -39,7 +39,7 @@ export function CtaSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold leading-tight mb-6"
+            className="text-3xl sm:text-4xl lg:text-5xl font-heading font-bold text-white leading-tight mb-6"
           >
             Take the First Step Towards
             <br />
