@@ -174,11 +174,14 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-:where(h1, h2, h3, h4, h5, h6) {
-  font-family: var(--font-heading);
-  color: var(--color-heading);
-  font-weight: 700;
-  line-height: 1.2;
+/* In the base layer so Tailwind utilities (e.g. text-white) can override it */
+@layer base {
+  :where(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--font-heading);
+    color: var(--color-heading);
+    font-weight: 700;
+    line-height: 1.2;
+  }
 }
 
 /* Selection color */
